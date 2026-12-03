@@ -31,3 +31,5 @@ _hit_music_restauracao_atual/
 *.tmp
 
 backup-r*-*
+# chave de criptografia do ativador (NUNCA vai pro GitHub)
+tools/.chave_cripto.txt

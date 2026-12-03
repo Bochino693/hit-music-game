@@ -20,6 +20,7 @@ boot_splash/show_image=false
 config/icon="res://images/hit_music.png"
 
 [autoload]
+Licenca="*res://autoload/Licenca.gd"
 
 DataMigration="*res://scripts/data_migration.gd"
 LedClient="*res://scripts/led_client.gd"
