@@ -6,3 +6,7 @@
 *.wav filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mov filter=lfs diff=lfs merge=lfs -text
+
+# Script do Windows (.bat) SEMPRE com quebra de linha do Windows (CRLF),
+# senao o cmd.exe le errado blocos com parenteses e fecha sozinho.
+*.bat text eol=crlf
