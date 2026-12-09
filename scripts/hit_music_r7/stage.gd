@@ -775,7 +775,7 @@ func _start_countdown() -> void:
 	_video_player.visible = true
 	if _video_player.stream != null:
 		_video_player.play()
-	else:
+	elif not str(_song.get("video", "")).is_empty():
 		push_warning("Video da musica nao foi carregado: " + str(_song.get("video", "")))
 	if _music_player.stream != null:
 		_music_player.play()
@@ -853,9 +853,9 @@ float rounded_rect_mask(vec2 uv, float radius_value) {
 }
 
 void fragment() {
-	vec4 source_color = texture(TEXTURE, UV);
+	vec4 src_color = texture(TEXTURE, UV);
 	float mask_value = rounded_rect_mask(UV, corner_radius);
-	COLOR = vec4(source_color.rgb, source_color.a * mask_value);
+	COLOR = vec4(src_color.rgb, src_color.a * mask_value);
 }
 """
 	var material := ShaderMaterial.new()

@@ -25,6 +25,8 @@ static func all_songs() -> Array:
 		if not raw_song is Dictionary:
 			continue
 		var song: Dictionary = (raw_song as Dictionary).duplicate(true)
+		if not _slot_disponivel(song):
+			continue
 		_prepare_colors(song)
 		result.append(song)
 
@@ -39,6 +41,28 @@ static func all_songs() -> Array:
 		result.append(extra)
 
 	return result
+
+
+## SLOT: musica que ja esta cadastrada no catalogo, mas cujo arquivo
+## ainda nao foi colocado no projeto ("slot": true). Enquanto o audio
+## nao existir ela simplesmente nao aparece; no dia em que o .mp3 for
+## colocado em songs/ com o nome combinado, ela entra sozinha, ja com
+## cores, universo e classificacao etaria. Capa e video sao opcionais.
+static func _slot_disponivel(song: Dictionary) -> bool:
+	if not bool(song.get("slot", false)):
+		return true
+	var audio_path: String = str(song.get("audio", ""))
+	if audio_path.is_empty():
+		return false
+	if not (ResourceLoader.exists(audio_path) or FileAccess.file_exists(audio_path)):
+		return false
+	for campo in ["cover", "video"]:
+		var caminho: String = str(song.get(campo, ""))
+		if caminho.is_empty():
+			continue
+		if not (ResourceLoader.exists(caminho) or FileAccess.file_exists(caminho)):
+			song[campo] = ""
+	return true
 
 
 static func get_song(song_id: String) -> Dictionary:

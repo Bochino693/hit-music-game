@@ -318,3 +318,60 @@ This creates the scene, wrapper script and catalog entry.
 ## Important synchronization note
 
 The charts are deterministic and BPM-based. Easy and hard are genuinely different, but exact note-to-drum synchronization still depends on the BPM and `chart_start` values in the JSON catalog. Adjust those values per song after testing on the cabinet.
+## Show, 50 músicas e classificação etária (R22)
+
+### O que entrou
+
+- **50 músicas no catálogo**: as 8 de fábrica, as 30 do pacote Lazer & Sport
+  (`songs/pacote/`, estendidas e com volume normalizado por
+  `tools/musicas/estender_pacote.py`) e 12 faixas originais mais agitadas
+  (`songs/originais/`, compostas por `tools/musicas/gerar_musicas.py`).
+  Capas em `images/capas/`. Tudo é recriado por
+  `python3 tools/musicas/montar_catalogo.py`.
+- **Camada de show** (`stage_show.gd`, `show_fundo.gd`, `show_frente.gd`,
+  `espectro.gd`), sem mudar a estrutura da tela:
+  - julgamento por nota (PERFEITO / ÓTIMO / BOM / ERROU) com faíscas;
+  - NOTA OURO (auréola dourada, vale o dobro) e elo entre notas simultâneas;
+  - marcos de combo (25, 50, 100...) e FEBRE a partir de 50;
+  - coroa de espectro em volta da roda e um visualizador interno por música
+    (`show_style`: barras, onda, petalas, raios, pontos, prisma), lendo o
+    áudio real do bus Master;
+  - RANK ao vivo no HUD (D, C, B, A, S, SS, SSS; B = 70% = classificado) e
+    carimbo do rank no resultado, com medalha FULL COMBO / TUDO PERFEITO.
+- **Recordes**: além da porcentagem e do ranking de 10 posições, o arquivo
+  `user://hit_music_records.json` guarda o melhor rank e a melhor medalha por
+  dificuldade (`rank_facil`, `medalha_dificil`...). O resultado mostra em que
+  lugar a partida entrou e o seletor mostra rank/medalha ao lado do recorde.
+- **Seletor** (`selector_show.gd`): selo etário sobre a capa, nível da fase,
+  coroa de espectro, e salto de categoria com o botão **F** (próxima) e **D**
+  (anterior) — também PageDown/PageUp.
+
+### Classificação etária
+
+Cada música aceita no JSON:
+
+```json
+"rating": { "age": "16", "descriptors": ["Violência", "Sangue"] }
+```
+
+Idades: `L`, `10`, `12`, `14`, `16`, `18`. O selo aparece no seletor, no HUD
+durante a música e na tela de dificuldade; a frase "NÃO RECOMENDADO PARA
+MENORES DE N ANOS" e os descritores aparecem por extenso sempre que a música não
+é livre. As classificações das músicas de anime são **estimativas** pela obra de
+origem — confira e ajuste no JSON (ou em `CLASSIFICACAO_ANTIGAS`, no
+`montar_catalogo.py`).
+
+### Slots: Vinland Saga e Paradox
+
+As duas já estão cadastradas com `"slot": true`. Enquanto o áudio não existir,
+elas não aparecem. Para ativar, basta colocar os arquivos com estes nomes:
+
+| Música       | Áudio (obrigatório)      | Capa (opcional)           | Vídeo (opcional)          |
+|--------------|--------------------------|---------------------------|---------------------------|
+| Vinland Saga | `songs/vinland_saga.mp3` | `images/vinland_saga.jpg` | `medias/vinland_saga.ogv` |
+| Paradox      | `songs/paradox.mp3`      | `images/paradox.jpg`      | `medias/paradox.ogv`      |
+
+Depois de subir o arquivo, ajuste `bpm` e `chart_start` da entrada em
+`data/hit_music_songs.json` (o valor atual, 150, é só um marcador) e confira a
+classificação etária (Vinland Saga está como 16 — violência, sangue; Paradox
+está como 12, a confirmar).

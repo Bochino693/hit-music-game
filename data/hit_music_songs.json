@@ -141,6 +141,12 @@
         "background_intensity": 0.22,
         "background_speed": 0.28,
         "jitter": 0.03
+      },
+      "rating": {
+        "age": "12",
+        "descriptors": [
+          "Violência fantasiosa"
+        ]
       }
     },
     {
@@ -284,6 +290,12 @@
         "background_intensity": 0.24,
         "background_speed": 0.42,
         "jitter": 0.02
+      },
+      "rating": {
+        "age": "10",
+        "descriptors": [
+          "Violência fantasiosa"
+        ]
       }
     },
     {
@@ -427,6 +439,13 @@
         "background_intensity": 0.22,
         "background_speed": 0.24,
         "jitter": 0.03
+      },
+      "rating": {
+        "age": "16",
+        "descriptors": [
+          "Violência",
+          "Sangue"
+        ]
       }
     },
     {
@@ -570,6 +589,12 @@
         "background_intensity": 0.25,
         "background_speed": 0.32,
         "jitter": 0.02
+      },
+      "rating": {
+        "age": "12",
+        "descriptors": [
+          "Violência fantasiosa"
+        ]
       }
     },
     {
@@ -713,6 +738,12 @@
         "background_intensity": 0.24,
         "background_speed": 0.38,
         "jitter": 0.02
+      },
+      "rating": {
+        "age": "12",
+        "descriptors": [
+          "Violência fantasiosa"
+        ]
       }
     },
     {
@@ -857,6 +888,14 @@
         "background_intensity": 0.27,
         "background_speed": 0.34,
         "jitter": 0.04
+      },
+      "rating": {
+        "age": "16",
+        "descriptors": [
+          "Linguagem imprópria",
+          "Violência",
+          "Drogas lícitas"
+        ]
       }
     },
     {
@@ -911,6 +950,10 @@
         "background_intensity": 0.22,
         "background_speed": 0.28,
         "jitter": 0.025
+      },
+      "rating": {
+        "age": "L",
+        "descriptors": []
       }
     },
     {
@@ -1054,7 +1097,1120 @@
         "background_intensity": 0.23,
         "background_speed": 0.3,
         "jitter": 0.02
+      },
+      "rating": {
+        "age": "14",
+        "descriptors": [
+          "Violência",
+          "Temas sensíveis"
+        ]
       }
+    },
+    {
+      "id": "ls_01_danca_dos_robozinhos",
+      "title": "DANÇA DOS ROBOZINHOS",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_01_danca_dos_robozinhos.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_01_danca_dos_robozinhos.jpg",
+      "bpm": 128.0,
+      "chart_start": 3.75,
+      "seed": 12000,
+      "colors": {
+        "primary": "#23FFA2",
+        "secondary": "#FFFFFF",
+        "accent": "#FF3F32",
+        "dark": "#05150E"
+      },
+      "universe_style": "ki_aura",
+      "cosmic_style": "spiral_galaxy",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_02_festa_de_neon",
+      "title": "FESTA DE NEON",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_02_festa_de_neon.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_02_festa_de_neon.jpg",
+      "bpm": 132.0,
+      "chart_start": 3.636,
+      "seed": 12037,
+      "colors": {
+        "primary": "#23FFC7",
+        "secondary": "#FFFFFF",
+        "accent": "#FF32C8",
+        "dark": "#051511"
+      },
+      "universe_style": "spiral_seal",
+      "cosmic_style": "supernova",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_03_planeta_colorido",
+      "title": "PLANETA COLORIDO",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_03_planeta_colorido.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_03_planeta_colorido.jpg",
+      "bpm": 124.0,
+      "chart_start": 3.871,
+      "seed": 12074,
+      "colors": {
+        "primary": "#23FFEC",
+        "secondary": "#FFFFFF",
+        "accent": "#FF8332",
+        "dark": "#051514"
+      },
+      "universe_style": "prism_field",
+      "cosmic_style": "constellation",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_04_pula_pula_digital",
+      "title": "PULA PULA DIGITAL",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_04_pula_pula_digital.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_04_pula_pula_digital.jpg",
+      "bpm": 138.0,
+      "chart_start": 3.478,
+      "seed": 12111,
+      "colors": {
+        "primary": "#23ECFF",
+        "secondary": "#FFFFFF",
+        "accent": "#FF3283",
+        "dark": "#051415"
+      },
+      "universe_style": "breath_waves",
+      "cosmic_style": "planetary",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_05_balada_do_astronauta",
+      "title": "BALADA DO ASTRONAUTA",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_05_balada_do_astronauta.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_05_balada_do_astronauta.jpg",
+      "bpm": 120.0,
+      "chart_start": 4.0,
+      "seed": 12148,
+      "colors": {
+        "primary": "#23C7FF",
+        "secondary": "#FFFFFF",
+        "accent": "#FFC832",
+        "dark": "#051115"
+      },
+      "universe_style": "portal_lab",
+      "cosmic_style": "deep_space",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_06_circuito_de_estrelas",
+      "title": "CIRCUITO DE ESTRELAS",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_06_circuito_de_estrelas.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_06_circuito_de_estrelas.jpg",
+      "bpm": 135.0,
+      "chart_start": 3.556,
+      "seed": 12185,
+      "colors": {
+        "primary": "#23A2FF",
+        "secondary": "#FFFFFF",
+        "accent": "#FF323F",
+        "dark": "#050E15"
+      },
+      "universe_style": "blade_shards",
+      "cosmic_style": "meteor",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_07_rock_do_recreio",
+      "title": "ROCK DO RECREIO",
+      "category": "ROCK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_07_rock_do_recreio.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_07_rock_do_recreio.jpg",
+      "bpm": 142.0,
+      "chart_start": 3.38,
+      "seed": 12222,
+      "colors": {
+        "primary": "#FF234B",
+        "secondary": "#FFFFFF",
+        "accent": "#32C1FF",
+        "dark": "#150508"
+      },
+      "universe_style": "rune_swarm",
+      "cosmic_style": "solar_crown",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_08_guitarras_no_parque",
+      "title": "GUITARRAS NO PARQUE",
+      "category": "ROCK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_08_guitarras_no_parque.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_08_guitarras_no_parque.jpg",
+      "bpm": 150.0,
+      "chart_start": 3.2,
+      "seed": 12259,
+      "colors": {
+        "primary": "#FF2326",
+        "secondary": "#FFFFFF",
+        "accent": "#32FF9A",
+        "dark": "#150505"
+      },
+      "universe_style": "moon_hive",
+      "cosmic_style": "aurora",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_09_super_herois_em_acao",
+      "title": "SUPER-HERÓIS EM AÇÃO",
+      "category": "ROCK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_09_super_herois_em_acao.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_09_super_herois_em_acao.jpg",
+      "bpm": 148.0,
+      "chart_start": 3.243,
+      "seed": 12296,
+      "colors": {
+        "primary": "#FF4523",
+        "secondary": "#FFFFFF",
+        "accent": "#327DFF",
+        "dark": "#150705"
+      },
+      "universe_style": "ki_aura",
+      "cosmic_style": "wormhole",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_10_corrida_maluca",
+      "title": "CORRIDA MALUCA",
+      "category": "ROCK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_10_corrida_maluca.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_10_corrida_maluca.jpg",
+      "bpm": 158.0,
+      "chart_start": 3.038,
+      "seed": 12333,
+      "colors": {
+        "primary": "#FF6A23",
+        "secondary": "#FFFFFF",
+        "accent": "#32FFDF",
+        "dark": "#150A05"
+      },
+      "universe_style": "spiral_seal",
+      "cosmic_style": "spiral_galaxy",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_11_banda_dos_monstrinhos",
+      "title": "BANDA DOS MONSTRINHOS",
+      "category": "ROCK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_11_banda_dos_monstrinhos.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_11_banda_dos_monstrinhos.jpg",
+      "bpm": 136.0,
+      "chart_start": 3.529,
+      "seed": 12370,
+      "colors": {
+        "primary": "#FF8F23",
+        "secondary": "#FFFFFF",
+        "accent": "#3238FF",
+        "dark": "#150D05"
+      },
+      "universe_style": "prism_field",
+      "cosmic_style": "supernova",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_12_pipoca_arco_iris",
+      "title": "PIPOCA ARCO-ÍRIS",
+      "category": "INFANTIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_12_pipoca_arco_iris.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_12_pipoca_arco_iris.jpg",
+      "bpm": 116.0,
+      "chart_start": 4.138,
+      "seed": 12407,
+      "colors": {
+        "primary": "#C5FF23",
+        "secondary": "#FFFFFF",
+        "accent": "#325FFF",
+        "dark": "#111505"
+      },
+      "universe_style": "breath_waves",
+      "cosmic_style": "constellation",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_13_passeio_no_carrossel",
+      "title": "PASSEIO NO CARROSSEL",
+      "category": "INFANTIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_13_passeio_no_carrossel.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_13_passeio_no_carrossel.jpg",
+      "bpm": 108.0,
+      "chart_start": 4.444,
+      "seed": 12444,
+      "colors": {
+        "primary": "#FF7F23",
+        "secondary": "#FFFFFF",
+        "accent": "#3247FF",
+        "dark": "#150C05"
+      },
+      "universe_style": "portal_lab",
+      "cosmic_style": "planetary",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_14_o_trenzinho_feliz",
+      "title": "O TRENZINHO FELIZ",
+      "category": "INFANTIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_14_o_trenzinho_feliz.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_14_o_trenzinho_feliz.jpg",
+      "bpm": 122.0,
+      "chart_start": 3.934,
+      "seed": 12481,
+      "colors": {
+        "primary": "#FFA423",
+        "secondary": "#FFFFFF",
+        "accent": "#32E8FF",
+        "dark": "#150E05"
+      },
+      "universe_style": "blade_shards",
+      "cosmic_style": "deep_space",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_15_brincadeira_no_jardim",
+      "title": "BRINCADEIRA NO JARDIM",
+      "category": "INFANTIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_15_brincadeira_no_jardim.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_15_brincadeira_no_jardim.jpg",
+      "bpm": 112.0,
+      "chart_start": 4.286,
+      "seed": 12518,
+      "colors": {
+        "primary": "#FFC923",
+        "secondary": "#FFFFFF",
+        "accent": "#6332FF",
+        "dark": "#151105"
+      },
+      "universe_style": "rune_swarm",
+      "cosmic_style": "meteor",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_16_dancinha_dos_bichinhos",
+      "title": "DANCINHA DOS BICHINHOS",
+      "category": "INFANTIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_16_dancinha_dos_bichinhos.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_16_dancinha_dos_bichinhos.jpg",
+      "bpm": 124.0,
+      "chart_start": 3.871,
+      "seed": 12555,
+      "colors": {
+        "primary": "#FFEE23",
+        "secondary": "#FFFFFF",
+        "accent": "#32A4FF",
+        "dark": "#151405"
+      },
+      "universe_style": "moon_hive",
+      "cosmic_style": "solar_crown",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_17_castelo_de_baloes",
+      "title": "CASTELO DE BALÕES",
+      "category": "INFANTIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_17_castelo_de_baloes.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_17_castelo_de_baloes.jpg",
+      "bpm": 104.0,
+      "chart_start": 4.615,
+      "seed": 12592,
+      "colors": {
+        "primary": "#EAFF23",
+        "secondary": "#FFFFFF",
+        "accent": "#A732FF",
+        "dark": "#141505"
+      },
+      "universe_style": "ki_aura",
+      "cosmic_style": "aurora",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_18_pixel_aventura",
+      "title": "PIXEL AVENTURA",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_18_pixel_aventura.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_18_pixel_aventura.jpg",
+      "bpm": 156.0,
+      "chart_start": 3.077,
+      "seed": 12629,
+      "colors": {
+        "primary": "#FF23E9",
+        "secondary": "#FFFFFF",
+        "accent": "#80FF32",
+        "dark": "#150514"
+      },
+      "universe_style": "spiral_seal",
+      "cosmic_style": "wormhole",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_19_moedas_no_espaco",
+      "title": "MOEDAS NO ESPAÇO",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_19_moedas_no_espaco.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_19_moedas_no_espaco.jpg",
+      "bpm": 164.0,
+      "chart_start": 2.927,
+      "seed": 12666,
+      "colors": {
+        "primary": "#5C23FF",
+        "secondary": "#FFFFFF",
+        "accent": "#68FF32",
+        "dark": "#090515"
+      },
+      "universe_style": "prism_field",
+      "cosmic_style": "spiral_galaxy",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_20_fase_secreta",
+      "title": "FASE SECRETA",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_20_fase_secreta.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_20_fase_secreta.jpg",
+      "bpm": 150.0,
+      "chart_start": 3.2,
+      "seed": 12703,
+      "colors": {
+        "primary": "#8123FF",
+        "secondary": "#FFFFFF",
+        "accent": "#FFF432",
+        "dark": "#0C0515"
+      },
+      "universe_style": "breath_waves",
+      "cosmic_style": "supernova",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_21_turbo_game",
+      "title": "TURBO GAME",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_21_turbo_game.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_21_turbo_game.jpg",
+      "bpm": 172.0,
+      "chart_start": 2.791,
+      "seed": 12740,
+      "colors": {
+        "primary": "#A623FF",
+        "secondary": "#FFFFFF",
+        "accent": "#32FF42",
+        "dark": "#0F0515"
+      },
+      "universe_style": "portal_lab",
+      "cosmic_style": "constellation",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_22_labirinto_de_luz",
+      "title": "LABIRINTO DE LUZ",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_22_labirinto_de_luz.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_22_labirinto_de_luz.jpg",
+      "bpm": 160.0,
+      "chart_start": 3.0,
+      "seed": 12777,
+      "colors": {
+        "primary": "#CB23FF",
+        "secondary": "#FFFFFF",
+        "accent": "#C5FF32",
+        "dark": "#110515"
+      },
+      "universe_style": "blade_shards",
+      "cosmic_style": "planetary",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_23_disco_dos_dinossauros",
+      "title": "DISCO DOS DINOSSAUROS",
+      "category": "DISCO",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_23_disco_dos_dinossauros.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_23_disco_dos_dinossauros.jpg",
+      "bpm": 118.0,
+      "chart_start": 4.068,
+      "seed": 12814,
+      "colors": {
+        "primary": "#FF238A",
+        "secondary": "#FFFFFF",
+        "accent": "#32FCFF",
+        "dark": "#15050D"
+      },
+      "universe_style": "rune_swarm",
+      "cosmic_style": "deep_space",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_24_groove_da_galera",
+      "title": "GROOVE DA GALERA",
+      "category": "DISCO",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_24_groove_da_galera.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_24_groove_da_galera.jpg",
+      "bpm": 116.0,
+      "chart_start": 4.138,
+      "seed": 12851,
+      "colors": {
+        "primary": "#FF2365",
+        "secondary": "#FFFFFF",
+        "accent": "#32FF5F",
+        "dark": "#15050A"
+      },
+      "universe_style": "moon_hive",
+      "cosmic_style": "meteor",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_25_patins_na_pista",
+      "title": "PATINS NA PISTA",
+      "category": "DISCO",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_25_patins_na_pista.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_25_patins_na_pista.jpg",
+      "bpm": 122.0,
+      "chart_start": 3.934,
+      "seed": 12888,
+      "colors": {
+        "primary": "#E023FF",
+        "secondary": "#FFFFFF",
+        "accent": "#32FF78",
+        "dark": "#130515"
+      },
+      "universe_style": "ki_aura",
+      "cosmic_style": "solar_crown",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_26_funk_dos_robos",
+      "title": "FUNK DOS ROBÔS",
+      "category": "DISCO",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_26_funk_dos_robos.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_26_funk_dos_robos.jpg",
+      "bpm": 110.0,
+      "chart_start": 4.364,
+      "seed": 12925,
+      "colors": {
+        "primary": "#FF23F8",
+        "secondary": "#FFFFFF",
+        "accent": "#8FFF32",
+        "dark": "#150515"
+      },
+      "universe_style": "spiral_seal",
+      "cosmic_style": "aurora",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_27_carnaval_das_cores",
+      "title": "CARNAVAL DAS CORES",
+      "category": "BRASIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_27_carnaval_das_cores.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_27_carnaval_das_cores.jpg",
+      "bpm": 136.0,
+      "chart_start": 3.529,
+      "seed": 12962,
+      "colors": {
+        "primary": "#3AFF23",
+        "secondary": "#FFFFFF",
+        "accent": "#FF32B2",
+        "dark": "#071505"
+      },
+      "universe_style": "prism_field",
+      "cosmic_style": "wormhole",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_28_tropical_kids",
+      "title": "TROPICAL KIDS",
+      "category": "BRASIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_28_tropical_kids.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_28_tropical_kids.jpg",
+      "bpm": 128.0,
+      "chart_start": 3.75,
+      "seed": 12999,
+      "colors": {
+        "primary": "#23FF31",
+        "secondary": "#FFFFFF",
+        "accent": "#AA32FF",
+        "dark": "#051506"
+      },
+      "universe_style": "breath_waves",
+      "cosmic_style": "spiral_galaxy",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_29_samba_dos_brinquedos",
+      "title": "SAMBA DOS BRINQUEDOS",
+      "category": "BRASIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_29_samba_dos_brinquedos.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_29_samba_dos_brinquedos.jpg",
+      "bpm": 140.0,
+      "chart_start": 3.429,
+      "seed": 13036,
+      "colors": {
+        "primary": "#23FF56",
+        "secondary": "#FFFFFF",
+        "accent": "#FF326D",
+        "dark": "#051509"
+      },
+      "universe_style": "portal_lab",
+      "cosmic_style": "supernova",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "ls_30_alegria_na_praca",
+      "title": "ALEGRIA NA PRAÇA",
+      "category": "BRASIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/pacote/ls_30_alegria_na_praca.mp3",
+      "video": "",
+      "cover": "res://images/capas/ls_30_alegria_na_praca.jpg",
+      "bpm": 132.0,
+      "chart_start": 3.636,
+      "seed": 13073,
+      "colors": {
+        "primary": "#23FF7B",
+        "secondary": "#FFFFFF",
+        "accent": "#EE32FF",
+        "dark": "#05150B"
+      },
+      "universe_style": "blade_shards",
+      "cosmic_style": "constellation",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_turbina_neon",
+      "title": "TURBINA NEON",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_turbina_neon.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_turbina_neon.jpg",
+      "bpm": 160.0,
+      "chart_start": 3.0,
+      "seed": 13110,
+      "colors": {
+        "primary": "#23FFA2",
+        "secondary": "#FFFFFF",
+        "accent": "#FF3F32",
+        "dark": "#05150E"
+      },
+      "universe_style": "rune_swarm",
+      "cosmic_style": "planetary",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_drift_galactico",
+      "title": "DRIFT GALÁCTICO",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_drift_galactico.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_drift_galactico.jpg",
+      "bpm": 174.0,
+      "chart_start": 2.759,
+      "seed": 13147,
+      "colors": {
+        "primary": "#23FFC7",
+        "secondary": "#FFFFFF",
+        "accent": "#FF32C8",
+        "dark": "#051511"
+      },
+      "universe_style": "moon_hive",
+      "cosmic_style": "deep_space",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_rei_do_combo",
+      "title": "REI DO COMBO",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_rei_do_combo.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_rei_do_combo.jpg",
+      "bpm": 184.0,
+      "chart_start": 2.609,
+      "seed": 13184,
+      "colors": {
+        "primary": "#23FFEC",
+        "secondary": "#FFFFFF",
+        "accent": "#FF8332",
+        "dark": "#051514"
+      },
+      "universe_style": "ki_aura",
+      "cosmic_style": "meteor",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_pista_laser",
+      "title": "PISTA LASER",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_pista_laser.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_pista_laser.jpg",
+      "bpm": 140.0,
+      "chart_start": 3.429,
+      "seed": 13221,
+      "colors": {
+        "primary": "#23ECFF",
+        "secondary": "#FFFFFF",
+        "accent": "#FF3283",
+        "dark": "#051415"
+      },
+      "universe_style": "spiral_seal",
+      "cosmic_style": "solar_crown",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_onda_synth",
+      "title": "ONDA SYNTH",
+      "category": "ELETRONICA",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_onda_synth.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_onda_synth.jpg",
+      "bpm": 124.0,
+      "chart_start": 3.871,
+      "seed": 13258,
+      "colors": {
+        "primary": "#23C7FF",
+        "secondary": "#FFFFFF",
+        "accent": "#FFC832",
+        "dark": "#051115"
+      },
+      "universe_style": "prism_field",
+      "cosmic_style": "aurora",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_hiper_arcade",
+      "title": "HIPER ARCADE",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_hiper_arcade.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_hiper_arcade.jpg",
+      "bpm": 170.0,
+      "chart_start": 2.824,
+      "seed": 13295,
+      "colors": {
+        "primary": "#FF23E9",
+        "secondary": "#FFFFFF",
+        "accent": "#80FF32",
+        "dark": "#150514"
+      },
+      "universe_style": "breath_waves",
+      "cosmic_style": "wormhole",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_chefao_final",
+      "title": "CHEFÃO FINAL",
+      "category": "ARCADE",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_chefao_final.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_chefao_final.jpg",
+      "bpm": 190.0,
+      "chart_start": 2.526,
+      "seed": 13332,
+      "colors": {
+        "primary": "#5C23FF",
+        "secondary": "#FFFFFF",
+        "accent": "#68FF32",
+        "dark": "#090515"
+      },
+      "universe_style": "portal_lab",
+      "cosmic_style": "spiral_galaxy",
+      "show_style": "barras",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_rock_da_ficha",
+      "title": "ROCK DA FICHA",
+      "category": "ROCK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_rock_da_ficha.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_rock_da_ficha.jpg",
+      "bpm": 176.0,
+      "chart_start": 2.727,
+      "seed": 13369,
+      "colors": {
+        "primary": "#FF2326",
+        "secondary": "#FFFFFF",
+        "accent": "#32FF9A",
+        "dark": "#150505"
+      },
+      "universe_style": "blade_shards",
+      "cosmic_style": "supernova",
+      "show_style": "onda",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_k_dance_estelar",
+      "title": "K-DANCE ESTELAR",
+      "category": "POP",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_k_dance_estelar.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_k_dance_estelar.jpg",
+      "bpm": 128.0,
+      "chart_start": 3.75,
+      "seed": 13406,
+      "colors": {
+        "primary": "#FF239F",
+        "secondary": "#FFFFFF",
+        "accent": "#32FFED",
+        "dark": "#15050E"
+      },
+      "universe_style": "rune_swarm",
+      "cosmic_style": "constellation",
+      "show_style": "petalas",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_batidao_robo",
+      "title": "BATIDÃO ROBÔ",
+      "category": "FUNK",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_batidao_robo.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_batidao_robo.jpg",
+      "bpm": 150.0,
+      "chart_start": 3.2,
+      "seed": 13443,
+      "colors": {
+        "primary": "#7C23FF",
+        "secondary": "#FFFFFF",
+        "accent": "#FFEF32",
+        "dark": "#0B0515"
+      },
+      "universe_style": "moon_hive",
+      "cosmic_style": "planetary",
+      "show_style": "raios",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_forro_do_fliperama",
+      "title": "FORRÓ DO FLIPERAMA",
+      "category": "BRASIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_forro_do_fliperama.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_forro_do_fliperama.jpg",
+      "bpm": 152.0,
+      "chart_start": 3.158,
+      "seed": 13480,
+      "colors": {
+        "primary": "#23FF56",
+        "secondary": "#FFFFFF",
+        "accent": "#FF326D",
+        "dark": "#051509"
+      },
+      "universe_style": "ki_aura",
+      "cosmic_style": "deep_space",
+      "show_style": "pontos",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "hm_frevo_eletrico",
+      "title": "FREVO ELÉTRICO",
+      "category": "BRASIL",
+      "scene": "res://scenes/user_song.tscn",
+      "audio": "res://songs/originais/hm_frevo_eletrico.mp3",
+      "video": "",
+      "cover": "res://images/capas/hm_frevo_eletrico.jpg",
+      "bpm": 156.0,
+      "chart_start": 3.077,
+      "seed": 13517,
+      "colors": {
+        "primary": "#23FF7B",
+        "secondary": "#FFFFFF",
+        "accent": "#EE32FF",
+        "dark": "#05150B"
+      },
+      "universe_style": "spiral_seal",
+      "cosmic_style": "meteor",
+      "show_style": "prisma",
+      "rating": {
+        "age": "L",
+        "descriptors": []
+      }
+    },
+    {
+      "id": "vinland_saga",
+      "title": "VINLAND SAGA",
+      "category": "ANIME",
+      "bpm": 150.0,
+      "chart_start": 4.0,
+      "seed": 9901,
+      "audio": "res://songs/vinland_saga.mp3",
+      "cover": "res://images/vinland_saga.jpg",
+      "video": "res://medias/vinland_saga.ogv",
+      "colors": {
+        "primary": "#C8102E",
+        "secondary": "#F2E9DC",
+        "accent": "#E0A526",
+        "dark": "#0A0507"
+      },
+      "universe_style": "blade_shards",
+      "cosmic_style": "aurora",
+      "show_style": "raios",
+      "rating": {
+        "age": "16",
+        "descriptors": [
+          "Violência",
+          "Sangue",
+          "Temas sensíveis"
+        ]
+      },
+      "scene": "res://scenes/user_song.tscn",
+      "slot": true
+    },
+    {
+      "id": "paradox",
+      "title": "PARADOX",
+      "category": "ANIME",
+      "bpm": 150.0,
+      "chart_start": 4.0,
+      "seed": 9902,
+      "audio": "res://songs/paradox.mp3",
+      "cover": "res://images/paradox.jpg",
+      "video": "res://medias/paradox.ogv",
+      "colors": {
+        "primary": "#7B5CFF",
+        "secondary": "#FFFFFF",
+        "accent": "#21E6C1",
+        "dark": "#06041A"
+      },
+      "universe_style": "portal_lab",
+      "cosmic_style": "wormhole",
+      "show_style": "prisma",
+      "rating": {
+        "age": "12",
+        "descriptors": []
+      },
+      "scene": "res://scenes/user_song.tscn",
+      "slot": true
     }
   ]
 }

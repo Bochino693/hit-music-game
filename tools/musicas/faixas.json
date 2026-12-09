@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hm_turbina_neon",
+  "titulo": "TURBINA NEON",
+  "bpm": 160,
+  "duracao": 89.5,
+  "compasso": 1.5
+ },
+ {
+  "id": "hm_drift_galactico",
+  "titulo": "DRIFT GALÁCTICO",
+  "bpm": 174,
+  "duracao": 82.5,
+  "compasso": 1.3793
+ },
+ {
+  "id": "hm_rei_do_combo",
+  "titulo": "REI DO COMBO",
+  "bpm": 184,
+  "duracao": 78.15,
+  "compasso": 1.3043
+ },
+ {
+  "id": "hm_pista_laser",
+  "titulo": "PISTA LASER",
+  "bpm": 140,
+  "duracao": 88.21,
+  "compasso": 1.7143
+ },
+ {
+  "id": "hm_onda_synth",
+  "titulo": "ONDA SYNTH",
+  "bpm": 124,
+  "duracao": 91.53,
+  "compasso": 1.9355
+ },
+ {
+  "id": "hm_batidao_robo",
+  "titulo": "BATIDÃO ROBÔ",
+  "bpm": 150,
+  "duracao": 82.5,
+  "compasso": 1.6
+ },
+ {
+  "id": "hm_forro_do_fliperama",
+  "titulo": "FORRÓ DO FLIPERAMA",
+  "bpm": 152,
+  "duracao": 94.08,
+  "compasso": 1.5789
+ },
+ {
+  "id": "hm_rock_da_ficha",
+  "titulo": "ROCK DA FICHA",
+  "bpm": 176,
+  "duracao": 81.59,
+  "compasso": 1.3636
+ },
+ {
+  "id": "hm_chefao_final",
+  "titulo": "CHEFÃO FINAL",
+  "bpm": 190,
+  "duracao": 75.76,
+  "compasso": 1.2632
+ },
+ {
+  "id": "hm_k_dance_estelar",
+  "titulo": "K-DANCE ESTELAR",
+  "bpm": 128,
+  "duracao": 88.75,
+  "compasso": 1.875
+ },
+ {
+  "id": "hm_frevo_eletrico",
+  "titulo": "FREVO ELÉTRICO",
+  "bpm": 156,
+  "duracao": 91.73,
+  "compasso": 1.5385
+ },
+ {
+  "id": "hm_hiper_arcade",
+  "titulo": "HIPER ARCADE",
+  "bpm": 170,
+  "duracao": 84.38,
+  "compasso": 1.4118
+ }
+]
