@@ -1061,10 +1061,10 @@ func _circular_video_material() -> ShaderMaterial:
 shader_type canvas_item;
 
 void fragment() {
-	vec4 source_color = texture(TEXTURE, UV);
+	vec4 src_color = texture(TEXTURE, UV);
 	float distance_value = distance(UV, vec2(0.5));
 	float mask_value = 1.0 - smoothstep(0.488, 0.500, distance_value);
-	COLOR = vec4(source_color.rgb, source_color.a * mask_value);
+	COLOR = vec4(src_color.rgb, src_color.a * mask_value);
 }
 """
 	var material := ShaderMaterial.new()

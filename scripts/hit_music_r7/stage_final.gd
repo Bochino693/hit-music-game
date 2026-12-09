@@ -1,4 +1,4 @@
-extends "res://scripts/hit_music_r7/stage_v11.gd"
+extends "res://scripts/hit_music_r7/stage_show.gd"
 ## STAGE FINAL R21
 ##
 ## A cadeia antiga continua fornecendo gameplay/UI, mas NÃO governa

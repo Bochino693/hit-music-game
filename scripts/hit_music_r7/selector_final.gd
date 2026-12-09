@@ -17,8 +17,8 @@ const PREVIEW_DURATION: float = 15.0
 const PREVIEW_ALPHA: float = 0.62
 const CARD_SPACING_RATIO: float = 0.205
 const CATEGORY_ORDER: Array[String] = [
-	"ANIME", "INFANTIL", "ROCK", "POP", "ELETRONICA",
-	"FUNK", "HIP HOP", "SERTANEJO", "GOSPEL", "CLASSICA", "OUTROS",
+	"ANIME", "INFANTIL", "ARCADE", "ELETRONICA", "ROCK", "POP", "DISCO",
+	"BRASIL", "FUNK", "HIP HOP", "SERTANEJO", "GOSPEL", "CLASSICA", "OUTROS",
 ]
 
 ## Botao que desce na lista — definido em led_client.gd, que e a fonte
@@ -1029,6 +1029,12 @@ func _category_color(category: String) -> Color:
 			return Color8(42, 235, 220)
 		"FUNK":
 			return Color8(188, 86, 255)
+		"ARCADE":
+			return Color8(150, 255, 60)
+		"DISCO":
+			return Color8(255, 120, 230)
+		"BRASIL":
+			return Color8(60, 230, 110)
 		"HIP HOP":
 			return Color8(255, 191, 54)
 		"SERTANEJO":
@@ -1139,10 +1145,10 @@ func _circular_video_material() -> ShaderMaterial:
 shader_type canvas_item;
 
 void fragment() {
-	vec4 source_color = texture(TEXTURE, UV);
+	vec4 src_color = texture(TEXTURE, UV);
 	float distance_value = distance(UV, vec2(0.5));
 	float mask_value = 1.0 - smoothstep(0.488, 0.500, distance_value);
-	COLOR = vec4(source_color.rgb, source_color.a * mask_value);
+	COLOR = vec4(src_color.rgb, src_color.a * mask_value);
 }
 """
 	var material := ShaderMaterial.new()

@@ -112,7 +112,7 @@ func _build() -> void:
 	circle_panel.add_theme_stylebox_override("panel", _panel_style(int(_circle_radius * 0.10)))
 	_content.add_child(circle_panel)
 
-	_record_label = _label("VOCÊ BATEU O RECORDE!", int(_circle_radius * 0.095), _accent, true)
+	_record_label = _label("VOCÊ BATEU O RECORDE!", int(_circle_radius * 0.074), _accent, true)
 	_record_label.position = Vector2(panel_size.x * 0.08, panel_size.y * 0.14)
 	_record_label.size = Vector2(panel_size.x * 0.84, panel_size.y * 0.16)
 	circle_panel.add_child(_record_label)
